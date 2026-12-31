@@ -23,4 +23,3 @@ jobs:
       - run: ruff check .
       - run: ruff format --check .
       - run: pytest
-      - run: python scripts/plot_figures.py
