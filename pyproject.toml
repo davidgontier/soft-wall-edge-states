@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "soft-wall-edge-states"
+description = "Edge states of tight-binding models with soft walls"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Camilo Gómez Araya" },
+    { name = "David Gontier" },
+    { name = "Hanne Van Den Bosch" },
+]
+keywords = ["edge states", "spectral flow", "tight-binding", "SSH", "graphene"]
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.7"]
+dev = ["matplotlib>=3.7", "pytest>=7", "ruff"]
+
+[project.urls]
+Homepage = "https://www.ceremade.dauphine.fr/~gontier/"
+Repository = "https://github.com/davidgontier/soft-wall-edge-states"
+
+[tool.hatch.version]
+path = "src/softwalls/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/softwalls"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "NPY", "UP", "W"]
+

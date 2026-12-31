@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Edge states for tight-binding operators with soft walls: numerical code"
+type: software
+authors:
+  - family-names: "Gómez Araya"
+    given-names: Camilo
+  - family-names: Gontier
+    given-names: David
+  - family-names: Van Den Bosch
+    given-names: Hanne
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/davidgontier/soft-wall-edge-states"
+preferred-citation:
+  type: article
+  title: "Edge states for tight-binding operators with soft walls"
+  authors:
+    - family-names: "Gómez Araya"
+      given-names: Camilo
+    - family-names: Gontier
+      given-names: David
+    - family-names: Van Den Bosch
+      given-names: Hanne
+  journal: "Communications in Mathematical Physics"
+  volume: 406
+  start: 160
+  year: 2025
+  doi: 10.1007/s00220-025-05326-1
